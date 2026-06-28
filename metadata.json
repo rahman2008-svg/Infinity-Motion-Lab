@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Motion Lab",
+  "description": "Interactive local avatar video creator, photo studio, drawing tool, collage, and movie builder without AI dependency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
